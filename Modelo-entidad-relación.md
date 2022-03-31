@@ -1,3 +1,3 @@
 
-![Model](https://user-images.githubusercontent.com/98563858/160958509-0d3b2aa8-081a-4a6c-8a47-203d41fcefe9.gif)
+![Model](https://user-images.githubusercontent.com/98563858/160958684-254395bc-fcf3-4718-b034-a2e06de63b5f.png)
 
