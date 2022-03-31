@@ -5,5 +5,5 @@
 * [Modelo de componentes]()
 * Modelo de dominio
 > * [Modelo de entidad relacion](Modelo-entidad-relación)
-> * [Descripción de campos](Diccionario-de-datos)
+> * [Descripción de campos](Listado-en-entidades,-campos-y-tipo)
 * [Reporte de pruebas exploratorias]()
