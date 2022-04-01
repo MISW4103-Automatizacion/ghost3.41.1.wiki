@@ -7,7 +7,7 @@
 | Usuario ya exsitente:                                                                                                                                                                |          |
 | El sistema solicitara el correo electrónico y el password que colocamos al momento de registrarnos en el sistema.                                                                    | ![image](https://user-images.githubusercontent.com/98563858/161301962-f516386b-1e53-4ff6-887c-3b72efbdc81c.png)  |
 | En caso de no recordar el password el sistema tiene la opción de recuperar la contraseña, podemos dar clic en el boton Forgot?, para esto la aplicación debe tener configurado el motor de correo electronico previamente. | ![image](https://user-images.githubusercontent.com/98563858/161302098-92f5b289-3e33-4876-ba9c-0885dc22a6b8.png) <br><br>|
-# DashBoard de GHOST
+# Página principal de GHOST
 ![image](https://user-images.githubusercontent.com/98563858/161303996-32f71121-225c-4597-b9c6-48c52a0fe70c.png)
 
                                                                           
