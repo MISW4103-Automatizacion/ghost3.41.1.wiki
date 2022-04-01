@@ -1,0 +1,12 @@
+| Eliminar una página.                                                                                                                                      |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Ingresamos a Design que esta al lado izquierdo de la pantalla en la sección de settings.                                                                  |
+| ![image](https://user-images.githubusercontent.com/98563858/161341891-fc9c911a-63c3-4995-b9d8-97c8232ef8fe.png)                                                                                                                                                   |
+| Buscamos el menú que deseamos eliminar.                                                                                                                   |
+| ![image](https://user-images.githubusercontent.com/98563858/161341914-d626ca15-1f07-4a03-9733-a85e4619b286.png)                                                                                                                                                   |
+| Damos clic en el icono de eliminar que aparece al lado derecho del menú que vamos a eliminar.                                                             |
+| ![image](https://user-images.githubusercontent.com/98563858/161341935-d36a0a9c-43a8-4c7a-8970-14631f6c9d81.png)                                                                                                                                                   |
+| Observamos que el menú ha desaparecido, para confirmar la eliminación damos clic en el botón Save que esta en la parte superior izquierda de la pantalla. |
+| ![image](https://user-images.githubusercontent.com/98563858/161341966-67f76339-4eab-48f0-8570-5e931d506935.png)                                                                                                                                                   |
+| Vamos a View Site para ver si el menú ha desaparecido en el blog.                                                                                         |
+| ![image](https://user-images.githubusercontent.com/98563858/161341992-dcea5c61-0b25-4511-a1f7-3db6cffa96c7.png)                                                                                                                                                   |
