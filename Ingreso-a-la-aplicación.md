@@ -5,7 +5,7 @@
 | Crear un usuario:                                                                                                                                                                    |
 | La primera vez solicitara crear un usuario, debe colocar un título para su proyecto, su nombre completo, correo electrónico y un password.                                           |
 | ![image](https://user-images.githubusercontent.com/98563858/161300580-d6343f28-a2d3-415f-af77-54e784236b6f.png)                                                                                                                                                                              |
-| Se pedira si desea invitar a alguien a formar parte de su esquipo para esto se pedira el correo eléctronico                                                                          |
+| Se pedira si desea invitar a alguien a formar parte de su equipo para esto se pedira el correo eléctronico                                                                          |
 | ![image](https://user-images.githubusercontent.com/98563858/161301243-ad17ec16-bd39-446d-8477-45dbb926d845.png)                                                                                                                                                                              |
 | Usuario ya exsitente:                                                                                                                                                                |
 | El sistema solicitara el correo electrónico y el password que colocamos al momento de registrarnos en el sistema.                                                                    |
