@@ -1,8 +1,8 @@
 | Listado de funcionalidades |
 | -------------------------- |
 | [Ingreso a la aplicación](Ingreso-a-la-aplicación)    |
-| [Crear Posts](Crear-un-nuevo-Post)                |
-| [Editar Posts](Modificar-un-Post-ya-creado)               |
+| [Crear Post](Crear-un-nuevo-Post)                |
+| [Editar Post](Modificar-un-Post-ya-creado)               |
 | [Eliminar Post](Eliminar-un-Post-ya-creado.)             |
 | Crear Página               |
 | Editar Página              |
