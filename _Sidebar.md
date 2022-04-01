@@ -1,5 +1,5 @@
 #### Semana 1
-* [Listado de funcionalidades]()
+* [Listado de funcionalidades](Lista-de-funcionalidades)
 * [Modelo de GUI]()
 * Modelo de dominio
 > * [Descripción técnica](Descripción-Técnica)
