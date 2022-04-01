@@ -14,7 +14,7 @@
 | ![image](https://user-images.githubusercontent.com/98563858/161335654-8733a245-1128-4804-88f7-74eeacafcbbc.png)                                                                                                       |
 | Guardamos los cambios y nos dirigimos a view site.                                                            |
 | ![image](https://user-images.githubusercontent.com/98563858/161335672-c3ecf0ad-2de5-463a-8709-5dea802b6890.png)                                                                                                       |
-| Vemos que se creó un nuevo menú en nuestro blog.                                                              |
+| Vemos que se creó un nuevo menú en nuestro blog llamado MI Página en la parte superior del blog.                                                              |
 | ![image](https://user-images.githubusercontent.com/98563858/161335692-68743d86-385e-4820-a39d-eecb7d1b5ebc.png)                                                                                                       |
 | Al dar clic allí este despliega la página recién creada.                                                      |
 | ![image](https://user-images.githubusercontent.com/98563858/161335717-feee2c95-a596-49f8-be5e-1562a25a9301.png)                                                                                                       |
