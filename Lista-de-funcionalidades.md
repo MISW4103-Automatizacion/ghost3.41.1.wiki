@@ -2,7 +2,7 @@
 | -------------------------- |
 | [Ingreso a la aplicación](Ingreso-a-la-aplicación)    |
 | [Crear Posts](Crear-un-nuevo-Post)                |
-| Editar Posts               |
+| [Editar Posts](Modificar-un-Post-ya-creado)               |
 | Eliminar Posts             |
 | Crear Página               |
 | Editar Página              |
