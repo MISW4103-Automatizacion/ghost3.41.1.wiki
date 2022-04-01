@@ -1,7 +1,7 @@
 | Listado de funcionalidades |
 | -------------------------- |
 | [Ingreso a la aplicación](Ingreso-a-la-aplicación)    |
-| Crear Posts                |
+| [Crear Posts](Crear-un-nuevo-Post)                |
 | Editar Posts               |
 | Eliminar Posts             |
 | Crear Página               |
