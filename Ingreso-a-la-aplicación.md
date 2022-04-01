@@ -1,4 +1,4 @@
-| Ingresar a la aplicación GHOST.                                                                                                                                                      | Imagen   |
+| Ingresar a la aplicación GHOST.                                                                                                                                                      |    |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- |
 | La ingresar el link http://localhost:2369/ghost por primera vez aparecera la imagen:                                                                                                 | ![image](https://user-images.githubusercontent.com/98563858/161300389-4c194bfd-494f-4c49-88fa-fd202c699e8a.png)  |
 | Crear un usuario:                                                                                                                                                                    |          |
