@@ -5,7 +5,7 @@
 | [Editar Post](Modificar-un-Post-ya-creado)               |
 | [Eliminar Post](Eliminar-un-Post-ya-creado.)             |
 | [Crear Página](Crear-una-página)               |
-| Crear Menú                 |
+| Ver una página ya creada en el blog                 |
 | Editar Página              |
 | Eliminar Página            |
 | Eliminar Menú              |
