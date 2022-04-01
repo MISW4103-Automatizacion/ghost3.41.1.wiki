@@ -1,0 +1,14 @@
+| Eliminar un  post ya creado                                                                                                                       |
+| ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Buscamos nuestro post en la lista de Posts que queremos eliminar, en este caso el post ya estaba publicado se encuentra en el gripo de published. |
+| ![image](https://user-images.githubusercontent.com/98563858/161322889-4af21e78-4d40-4402-9afd-15e62ee69425.png)                                                                                                                                           |
+| Seleccionamos nuestro post que queremos eliminar, damos clic en settings que está en la parte izquierda de la pantalla.                           |
+| ![image](https://user-images.githubusercontent.com/98563858/161322917-149eb788-c2ed-4e20-954d-fcf3db39b02e.png)                                                                                                                                           |
+| No desplazamos a la parte inferior de settings encontramos el botón delete post y le damos clic.                                                  |
+| ![image](https://user-images.githubusercontent.com/98563858/161322945-ed18834f-7e41-468f-ba21-caeaa3c7af10.png)                                                                                                                                           |
+| Nos aparece el mensaje de confirmación en donde nos pregunta si estamos seguros de eliminar el post.                                              |
+| ![image](https://user-images.githubusercontent.com/98563858/161322981-567e0d82-df3e-490b-8ad3-b4464832c4b5.png)                                                                                                                                           |
+| Damos clic en Delete, y el post ha desaparecido de nuestra lista.                                                                                 |
+| ![image](https://user-images.githubusercontent.com/98563858/161323011-0d38304d-4039-48a7-9916-3c877326dd6f.png)                                                                                                                                           |
+| Consultamos el blog y el post ya no se encuentra cargado.                                                                                         |
+| ![image](https://user-images.githubusercontent.com/98563858/161323035-0621cd4a-360a-4b34-b41f-12e062fa5d67.png)                                                                                                                                           |
