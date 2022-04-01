@@ -8,7 +8,7 @@
 | [Ver una página ya creada en el blog](Ver-una-página-ya-creada-en-el-blog)                 |
 | [Editar Página](Modificar-una-página)              |
 | [Eliminar Página](Eliminar-una-página)            |
-| Eliminar Menú              |
+| [Eliminar Menú](Eliminar-menú)              |
 | Crear Tag                  |
 | Editar Tag                 |
 | Eliminar Tag               |
