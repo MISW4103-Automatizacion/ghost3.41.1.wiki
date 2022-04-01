@@ -9,6 +9,6 @@
 | [Editar Página](Modificar-una-página)              |
 | [Eliminar Página](Eliminar-una-página)            |
 | [Eliminar Menú](Eliminar-menú)              |
-| Crear Tag                  |
+| [Crear Tag](Crear-un-tag)                  |
 | Editar Tag                 |
 | Eliminar Tag               |
