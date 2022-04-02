@@ -1,0 +1,12 @@
+| Modificar un tag                                                                                                                               |
+| ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Se ingresa al menú de Tags que esta al lado izquierdo de la pantalla, allí se despliega la lista de tags que están configurados en el sistema. |
+| ![image](https://user-images.githubusercontent.com/98563858/161355776-d60149cf-e46f-4fa2-a2aa-7c913692cc65.png)                                                                                                                                        |
+| Se selecciona el tag que se desea modificar.                                                                                                   |
+| ![image](https://user-images.githubusercontent.com/98563858/161355788-f9e23630-4e1f-4518-9c63-884faa6d4632.png)                                                                                                                                        |
+| Se cambia el nombre del tag y el color.                                                                                                        |
+| ![image](https://user-images.githubusercontent.com/98563858/161355803-b062b001-5e66-44fa-b1fc-9e404768e6ac.png)                                                                                                                                        |
+| Se da clic en el botón Save para guardar los cambios.                                                                                          |
+| ![image](https://user-images.githubusercontent.com/98563858/161355815-84e92b00-2e19-49c6-859a-688c8a062ffe.png)                                                                                                                                        |
+| Vamos a la opción view page y allí se ve reflejado el cambio de nombre del tag.                                                                |
+| ![image](https://user-images.githubusercontent.com/98563858/161355832-48a16730-c8b1-4c5e-bcf7-900b8d621017.png)                                                                                                                                        |
