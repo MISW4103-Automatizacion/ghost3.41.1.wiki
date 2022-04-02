@@ -11,4 +11,4 @@
 | [Eliminar Menú](Eliminar-menú)              |
 | [Crear Tag](Crear-un-tag)                  |
 | [Editar Tag](Modificar-un-tag)                 |
-| Eliminar Tag               |
+| [Eliminar Tag](Eliminar-un-tag)               |
