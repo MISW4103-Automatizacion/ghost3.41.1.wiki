@@ -10,5 +10,5 @@
 | [Eliminar Página](Eliminar-una-página)            |
 | [Eliminar Menú](Eliminar-menú)              |
 | [Crear Tag](Crear-un-tag)                  |
-| Editar Tag                 |
+| [Editar Tag](Modificar-un-tag)                 |
 | Eliminar Tag               |
