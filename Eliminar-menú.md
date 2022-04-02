@@ -1,4 +1,4 @@
-| Eliminar una página.                                                                                                                                      |
+| Eliminar un menú                                                                                                                                      |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Ingresamos a Design que esta al lado izquierdo de la pantalla en la sección de settings.                                                                  |
 | ![image](https://user-images.githubusercontent.com/98563858/161341891-fc9c911a-63c3-4995-b9d8-97c8232ef8fe.png)                                                                                                                                                   |
