@@ -5,4 +5,4 @@
 > * [Descripción técnica](Descripción-Técnica)
 > * [Modelo de entidad relacion](Modelo-entidad-relación)
 > * [Descripción de entidades, campos, tipo](Listado-en-entidades,-campos-y-tipo)
-* [Reporte de pruebas exploratorias]()
+* [Reporte de pruebas exploratorias](Escenarios-de-pruebas-ejecutados)
